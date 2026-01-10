@@ -11,12 +11,12 @@ Fitness Forge is a Flutter-based fitness coaching app. It helps users create per
 
  ## 🚀 Features
 
--Personalized workout routines 🏋️‍♂️
--Progress tracking with milestones 📈
--Guided exercise instructions with step-by-step demos 🎬
--Failure/resilience simulations to test progress ⚡
--Smooth navigation and responsive UI ✨
--Modular and clean code structure for scalability
+- Personalized workout routines 🏋️‍♂️
+- Progress tracking with milestones 📈
+- Guided exercise instructions with step-by-step demos 🎬
+- Failure/resilience simulations to test progress ⚡
+- Smooth navigation and responsive UI ✨
+- Modular and clean code structure for scalability
 
 ---
 
