@@ -36,7 +36,7 @@ Fitness Forge is a Flutter-based fitness coaching app. It helps users create per
 1. Clone the repository 
 ```bash
 git clone https://github.com/therealvictorad/fitness-forge.git
-
+```
 2. Navigate to the project directory 
 ```bash
 cd fitness-forge
